@@ -4,7 +4,7 @@
 
 ## Web App
 We made a web application for this simulation, it does not do everything that the python code base is able to do, but it can run simple simulation and basic analysis. 
-Simulation Editor web application: https://opinion-workshop.vercel.app
+Simulation Editor web application: [https://opinion-workshop.vercel.app](https://opinion-workshop-webapp.vercel.app)
 
 ## Installation with pixi
 
